@@ -1,3 +1,39 @@
+Türkiye 2.0 — Kurumsal Hata Düzeltmeleri ve Yama Notları. Türkiye'nin toplumsal, bürokratik ve kurumsal sorunlarını yazılım mühendisliği terminolojisiyle eleştiren açık kaynaklı bir siyasi ve toplumsal hiciv. Deployment pending since 2000. GERÇEK YAZILIM DEĞİLDİR 
+
+DİKKATE KALBİ DAYANAMAYACAK OLANLAR DİL ALTI ALSIN AMBULANSI ÇAĞIRSIN HEHEHEHEEH YOKSA SORUMLULUK KABUL ETMİYORUZ 
+KALP KRİZİNDEN VE BEYİM KANAMASINDAN ÖLÜRSENİZ BEN SORUMLU DEĞİLİM KATİL DEĞİLİM
+
+Türkiye 2.0.0 — Kurumsal Hata Düzeltmeleri ve Yama Notları
+
+Kayırmacılık: Kaldırılması önerildi.
+
+Liyakat: Etkinleştirilmesi bekleniyor.
+
+Bürokratik sorumluluk: Yanıt vermiyor.
+
+Hukukun üstünlüğü: Bağımlılık hatası.
+
+Toplumsal ikiyüzlülük: Eski sürümden devralındı.
+
+Yetişkin özerkliği: Erişim reddedildi.
+
+Eleştiri özgürlüğü: Yetkilendirme sorunu.
+
+Kurumsal hesap verebilirlik: Henüz uygulanmadı.
+
+Reviewers: 600 milletvekili.
+
+Deployment status: Pending.
+
+Known issue: Sistem, kendi hatalarını bildiren kullanıcıları hata olarak algılıyor.
+
+Developer: Doğukan Yegin
+
+Bu depo toplumsal ve siyasi hiciv amacıyla hazırlanmıştır.
+
+DOĞUKAN YEGİN:AMINA KOYAYIM MERGE EDİN MERGE HEHEHEEHH
+
+
 TÜRKİYE 2.0 — KURUMSAL HATA DÜZELTMELERİ VE YAMA NOTLARI
 
 Bir yazılım geliştiricisinin gözünden toplumsal ve kurumsal sistem eleştirisi
